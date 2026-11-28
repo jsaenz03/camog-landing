@@ -261,6 +261,23 @@ section { padding: clamp(3.5rem, 8vw, 6rem) 0; }
   flex-wrap: wrap;
   gap: 0.8rem;
 }
+.hero-platforms {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem 1.6rem;
+  margin-top: 1.6rem;
+}
+.hero-platforms a {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.55rem;
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: var(--muted);
+  text-decoration: none;
+}
+.hero-platforms a:hover { color: var(--ink); }
+.hero-platforms svg { width: 15px; height: 15px; flex: none; }
 
 .shot-wrap { position: relative; }
 .shot-wrap::before {
