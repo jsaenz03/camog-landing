@@ -38,9 +38,9 @@ Connect this repo to Netlify with: build command **none**, publish directory
   If the site lands on a different domain, update `rel="canonical"`, the
   `og:url` and `og:image` meta tags, the `@id`/`url` values in the JSON-LD
   schema block, `robots.txt`, `sitemap.xml` and `llms.txt`.
-- **macOS link**: the download CTA points at
-  `github.com/jsaenz03/camorg/releases/latest`; keep it in sync with how
-  builds are actually distributed.
+- **macOS link**: the download CTA points at the licence site's downloads
+  section (`https://camog-license.cliniciq.com.au/#download`); GitHub release
+  URLs are deliberately kept off the public site.
 
 ## Copy sources
 

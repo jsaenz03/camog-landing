@@ -34,5 +34,5 @@ All prices in Australian dollars (AUD), billed annually per licence. Every licen
 
 - Licences and checkout: https://camog-license.cliniciq.com.au/buy
 - Windows (Microsoft Store): https://apps.microsoft.com/detail/9P26QN81HW16
-- macOS (direct download): https://github.com/jsaenz03/camorg/releases/latest
+- macOS (direct download): https://camog-license.cliniciq.com.au/#download
 - Support: admin@cliniciq.com.au

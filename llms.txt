@@ -13,7 +13,7 @@ Camog works offline after a one-time licence activation; when online it re-check
 
 - [Camog home](https://camog.jsaenz.au/): what Camog does, how it works, privacy, pricing and FAQ
 - [Download for Windows](https://apps.microsoft.com/detail/9P26QN81HW16)
-- [Download for macOS](https://github.com/jsaenz03/camorg/releases/latest)
+- [Download for macOS](https://camog-license.cliniciq.com.au/#download)
 
 ## Legal
 
